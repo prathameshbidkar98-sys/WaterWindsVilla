@@ -260,11 +260,10 @@
   <section id="about" class="about">
     <div class="wrap about-grid">
       <div>
-        <h2>A hillside home built for slow weekends</h2>
-        <p>WaterWinds is a 4 BHK, two-storey brick villa set on a hill, with room for 15 to 20 guests. Downstairs, a large marble-floored hall holds the living area, dining table and a bar counter. Upstairs, the bedrooms open onto balconies facing the hills.</p>
-        <p>Outside there is a lawn with a gazebo at the edge of the slope, which is the best place in the villa to watch the sun go down over the valley. Families and groups of friends stay here for the space, the privacy and the view.</p>
+        <h2>About</h2>
+        <p>WaterWinds is a private 4 BHK hillside villa near Pawna Lake, made for 15 to 20 guests. Its warm terracotta walls glow at golden hour, and the whole place faces the valley. Inside, a wide marble-floored hall holds the living area, the dining table and a bar counter, with sliding doors that open to the view. The air-conditioned bedrooms, with Smart TVs, lead onto balconies facing the hills. Outside, the lawn runs to a gazebo at the edge of the slope, the best seat in the house when the sun goes down over the valley and the water. Soak in the jacuzzi, sit down to a meal our team arranges for you, and spend the evening together. Check-in is at 2 PM and check-out at 10 AM. It is a place for families and groups of friends who want space, privacy and a view.</p>
       </div>
-      <img src="images/v02-m.webp" alt="Brick front of WaterWinds villa with the first-floor balcony" loading="lazy">
+      <img src="images/v02-m.webp" alt="Front of WaterWinds villa with the first-floor balcony" loading="lazy">
     </div>
   </section>
 
@@ -308,8 +307,8 @@
       </div>
       <div class="gallery-grid" id="gallery-grid">
         <button type="button" data-cat="out" data-full="images/v03.webp" hidden><img src="images/v03-s.webp" alt="Gazebo on the lawn with the valley behind" loading="lazy"></button>
-        <button type="button" data-cat="out" data-full="images/v01.webp" hidden><img src="images/v01-s.webp" alt="Garden path and brick front of the villa" loading="lazy"></button>
-        <button type="button" data-cat="out" data-full="images/v02.webp" hidden><img src="images/v02-s.webp" alt="Brick front with the first-floor balcony" loading="lazy"></button>
+        <button type="button" data-cat="out" data-full="images/v01.webp" hidden><img src="images/v01-s.webp" alt="Garden path and front of the villa" loading="lazy"></button>
+        <button type="button" data-cat="out" data-full="images/v02.webp" hidden><img src="images/v02-s.webp" alt="Front of the villa with the first-floor balcony" loading="lazy"></button>
         <button type="button" data-cat="out" data-full="images/v09.webp" hidden><img src="images/v09-s.webp" alt="Balcony looking over the gazebo at sunset" loading="lazy"></button>
         <button type="button" data-cat="out" data-full="images/v10.webp" hidden><img src="images/v10-s.webp" alt="Sunset over the hills from the balcony" loading="lazy"></button>
         <button type="button" data-cat="out" data-full="images/v18.webp" hidden><img src="images/v18-s.webp" alt="Terrace and gazebo at sunset" loading="lazy"></button>
@@ -522,7 +521,7 @@
   function show(i) {
     idx = (i + list.length) % list.length;
     const im = list[idx].querySelector('img');
-    lbImg.src = list[idx].dataset.full; lbImg.alt = im.alt;
+    lbImg.src = list[idx].dataset.full || im.src; lbImg.alt = im.alt;
     lbCap.textContent = im.alt + '  (' + (idx + 1) + ' of ' + list.length + ')';
   }
   items.forEach(b => b.addEventListener('click', () => {
